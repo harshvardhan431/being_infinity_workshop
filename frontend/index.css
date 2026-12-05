@@ -1,3 +1,45 @@
 h1{
     color:aqua;
 }
+
+.box{
+    border:2px solid black;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 499px;
+    align-content: center;
+    margin-left: 35%;
+    background-color: white;
+    text-align: center;
+}
+.box img{
+    width:100%;
+}
+button{
+    padding:5px;
+    background-color:aliceblue;
+    border:10px soild black;
+    border-radius: 10px;
+    width:70%;
+}
+body{
+    background-color: grey;
+}
+header{
+    height:50px;
+    background-color: chocolate;
+    margin:5px;
+    text-align: center;
+    border:2px solid black;
+    color:black;
+    
+}
+li{
+    text-decoration:none;
+    padding-top: 5px;
+}
+a{
+    text-decoration: none;
+    color:black;
+}
+
