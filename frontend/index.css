@@ -42,4 +42,6 @@ a{
     text-decoration: none;
     color:black;
 }
-
+#nav_bar a{
+    padding:10px;
+}
